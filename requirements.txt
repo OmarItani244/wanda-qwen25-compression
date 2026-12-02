@@ -1,0 +1,10 @@
+# Versions used in the reported runs (Kaggle image): Python 3.13.16
+torch==2.11.0
+transformers==5.20.2
+# Other packages imported by the notebooks (versions as provided by Kaggle)
+datasets
+huggingface_hub
+numpy
+pandas
+packaging
+ipython

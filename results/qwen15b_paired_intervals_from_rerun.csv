@@ -1,0 +1,25 @@
+comparison,sparsity_percent,benchmark,scoring,examples,difference_pp,ci95_lower_pp,ci95_upper_pp,note
+wanda_mean_minus_magnitude,20,ARC-Easy,raw,2376,1.6695,0.4910,2.8483,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,20,ARC-Easy,character-normalized,2376,2.7918,1.5292,3.9983,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,20,ARC-Challenge,raw,1172,-0.3413,-2.1047,1.4505,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,20,ARC-Challenge,character-normalized,1172,2.1900,0.4551,3.9249,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,20,HellaSwag,raw,2000,0.4333,-0.3000,1.2000,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,20,HellaSwag,character-normalized,2000,0.2167,-0.6167,1.0333,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,ARC-Easy,raw,2376,8.2632,6.7200,9.7924,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,ARC-Easy,character-normalized,2376,9.3996,7.7862,10.9989,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,ARC-Challenge,raw,1172,4.1809,1.9340,6.4278,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,ARC-Challenge,character-normalized,1172,2.9295,0.7110,5.2332,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,HellaSwag,raw,2000,1.3000,0.2500,2.3667,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,30,HellaSwag,character-normalized,2000,2.4500,1.2000,3.7333,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,ARC-Easy,raw,2376,20.4966,18.4764,22.5452,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,ARC-Easy,character-normalized,2376,21.5067,19.5146,23.4848,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,ARC-Challenge,raw,1172,8.6746,5.8582,11.5188,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,ARC-Challenge,character-normalized,1172,9.3003,6.6268,11.9177,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,HellaSwag,raw,2000,8.9333,7.3496,10.5504,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+wanda_mean_minus_magnitude,50,HellaSwag,character-normalized,2000,15.4333,13.4500,17.4333,Qwen2.5-1.5B; Wanda averaged over seeds 42-44 per question; paired percentile bootstrap 10000 resamples; rng seed 2026; unadjusted
+gptq_mean_minus_dense,,ARC-Easy,raw,2376,-1.2767,-2.1605,-0.4068,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
+gptq_mean_minus_dense,,ARC-Easy,character-normalized,2376,-0.1263,-1.1083,0.8838,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
+gptq_mean_minus_dense,,ARC-Challenge,raw,1172,-2.0762,-3.6121,-0.5688,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
+gptq_mean_minus_dense,,ARC-Challenge,character-normalized,1172,-2.3322,-3.8680,-0.7964,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
+gptq_mean_minus_dense,,HellaSwag,raw,2000,-1.1667,-1.8333,-0.5167,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
+gptq_mean_minus_dense,,HellaSwag,character-normalized,2000,-0.8500,-1.6500,-0.0500,Qwen2.5-1.5B; GPTQ averaged over seeds 42-44 per question; same bootstrap
