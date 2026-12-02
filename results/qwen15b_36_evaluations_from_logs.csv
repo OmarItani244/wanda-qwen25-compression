@@ -1,0 +1,37 @@
+configuration,benchmark,n,unit,perplexity,raw_correct,normalized_correct,raw_accuracy_pct,char_normalized_accuracy_pct,provenance
+wanda_s50_seed42,WikiText-2,299077,scored tokens,12.6056,,,,,pasted run output
+wanda_s50_seed42,ARC-Easy,2376,examples,,1595,1521,67.12962962962963,64.01515151515152,pasted scores and/or paired counts
+wanda_s50_seed42,ARC-Challenge,1172,examples,,377,409,32.16723549488054,34.89761092150171,pasted scores and/or paired counts
+wanda_s50_seed42,HellaSwag,2000,examples,,856,1137,42.8,56.85,pasted scores and/or paired counts
+wanda_s50_seed43,WikiText-2,299077,scored tokens,12.4912,,,,,pasted run output
+wanda_s50_seed43,ARC-Easy,2376,examples,,1608,1514,67.67676767676768,63.72053872053872,pasted scores and/or paired counts
+wanda_s50_seed43,ARC-Challenge,1172,examples,,381,425,32.508532423208194,36.262798634812285,pasted scores and/or paired counts
+wanda_s50_seed43,HellaSwag,2000,examples,,850,1140,42.5,57.0,pasted scores and/or paired counts
+wanda_s50_seed44,WikiText-2,299077,scored tokens,12.7246,,,,,pasted run output
+wanda_s50_seed44,ARC-Easy,2376,examples,,1600,1516,67.34006734006734,63.804713804713806,pasted scores and/or paired counts
+wanda_s50_seed44,ARC-Challenge,1172,examples,,372,414,31.74061433447099,35.32423208191126,pasted scores and/or paired counts
+wanda_s50_seed44,HellaSwag,2000,examples,,846,1127,42.3,56.35,pasted scores and/or paired counts
+magnitude_s20,WikiText-2,299077,scored tokens,8.9764,,,,,pasted run output
+magnitude_s20,ARC-Easy,2376,examples,,1733,1648,72.93771043771044,69.36026936026936,pasted scores and/or paired counts
+magnitude_s20,ARC-Challenge,1172,examples,,475,490,40.52901023890785,41.80887372013652,pasted scores and/or paired counts
+magnitude_s20,HellaSwag,2000,examples,,1008,1346,50.4,67.3,pasted scores and/or paired counts
+magnitude_s30,WikiText-2,299077,scored tokens,11.9170,,,,,pasted run output
+magnitude_s30,ARC-Easy,2376,examples,,1585,1493,66.70875420875421,62.83670033670034,pasted scores and/or paired counts
+magnitude_s30,ARC-Challenge,1172,examples,,424,476,36.177474402730375,40.61433447098976,pasted scores and/or paired counts
+magnitude_s30,HellaSwag,2000,examples,,960,1278,48.0,63.9,pasted scores and/or paired counts
+magnitude_s50,WikiText-2,299077,scored tokens,85.0974,,,,,pasted run output
+magnitude_s50,ARC-Easy,2376,examples,,1114,1006,46.88552188552188,42.34006734006734,pasted scores and/or paired counts
+magnitude_s50,ARC-Challenge,1172,examples,,275,307,23.4641638225256,26.194539249146757,pasted scores and/or paired counts
+magnitude_s50,HellaSwag,2000,examples,,672,826,33.6,41.3,pasted scores and/or paired counts
+gptq_w4_seed42,WikiText-2,299077,scored tokens,9.886326637192731,,,,,pasted run output
+gptq_w4_seed42,ARC-Easy,2376,examples,,1741,1701,73.27441077441077,71.5909090909091,pasted scores and/or paired counts
+gptq_w4_seed42,ARC-Challenge,1172,examples,,462,492,39.419795221843,41.97952218430034,pasted scores and/or paired counts
+gptq_w4_seed42,HellaSwag,2000,examples,,1000,1350,50.0,67.5,pasted scores and/or paired counts
+gptq_w4_seed43,WikiText-2,299077,scored tokens,10.146844867244772,,,,,pasted run output
+gptq_w4_seed43,ARC-Easy,2376,examples,,1784,1716,75.08417508417509,72.22222222222223,pasted scores and/or paired counts
+gptq_w4_seed43,ARC-Challenge,1172,examples,,457,517,38.99317406143345,44.11262798634812,pasted scores and/or paired counts
+gptq_w4_seed43,HellaSwag,2000,examples,,1003,1344,50.15,67.2,pasted scores and/or paired counts
+gptq_w4_seed44,WikiText-2,299077,scored tokens,9.975543108580178,,,,,pasted run output
+gptq_w4_seed44,ARC-Easy,2376,examples,,1769,1674,74.45286195286195,70.45454545454545,pasted scores and/or paired counts
+gptq_w4_seed44,ARC-Challenge,1172,examples,,457,493,38.99317406143345,42.06484641638225,pasted scores and/or paired counts
+gptq_w4_seed44,HellaSwag,2000,examples,,999,1347,49.95,67.35,pasted scores and/or paired counts
