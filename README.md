@@ -6,6 +6,11 @@ Qwen2.5-0.5B and Qwen2.5-1.5B, compared with row-wise magnitude pruning and
 bytes as FP16 rows, chosen by activation-weighted output error, by weight error
 or at random.
 
+**Paper:** [Pruning, Quantizing, and Repairing Small Language Models with Input
+Activations: A Wanda Reimplementation on Qwen2.5](paper/Omar_Itani_COE549_Final_Paper.pdf)
+(Omar Itani, COE 549 Advanced Large Language Models, Lebanese American University).
+All result tables in this repository are reported in the paper.
+
 No compression library is used: Wanda, magnitude pruning, GPTQ and the repair
 patches are implemented directly in PyTorch.
 
@@ -16,6 +21,7 @@ patches are implemented directly in PyTorch.
 | `notebooks/qwen05b_pipeline.py` | Qwen2.5-0.5B: environment record, evaluation data, C4 calibration sets, scorers, dense baselines, Wanda (20/30/50%, seeds 42-44), magnitude pruning, 4-bit GPTQ (seeds 42-44). 64 evaluations. |
 | `notebooks/qwen15b_pipeline_and_repair.py` | Qwen2.5-1.5B: the same 64 evaluations, then the FP16 row-repair study on GPTQ seeds 42 and 43 (10 WikiText-2 evaluations). |
 | `results/` | Summary tables used in the paper (see below). |
+| `paper/` | The final paper (PDF). |
 | `requirements.txt` | Python packages imported by the notebooks. |
 
 Each notebook file is Kaggle notebook code in the order it was run. Every
